@@ -1,7 +1,7 @@
 /*
    CSE106 Project - main.c (test program, not part of library)
-   Name: Md Irfan Farabi
-   Student ID: 2026-02-60-507
+   Name: Irshadul Islam Wasif
+   Student ID: 2026-02-60-510
    Section: 12
    Date: 14/12/2026
 
@@ -38,8 +38,8 @@ static void printMatrix(int **mat, int N)
 int main(void)
 {
     /* Student ID printed first line - needed for project screenshots */
-    printf("Student ID: 2026-02-60-507\n");
-    printf("Name: Md Irfan Farabi | Section: 12\n");
+    printf("Student ID: 2026-02-60-510\n");
+    printf("Name: Irshadul Islam Wasif | Section: 12\n");
     printf("CSE106 Project Test Program\n\n");
 
     /* ---------------- Number Theory Tests ---------------- */
